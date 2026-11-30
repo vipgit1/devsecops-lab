@@ -1,0 +1,6 @@
+version: v1.25.0
+ignore:
+  SNYK-JS-GOOF-0001:
+    - "*":
+        reason: Demo
+        expires: 2027-01-31T00:00:00.000Z
